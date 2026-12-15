@@ -1,6 +1,6 @@
 # Sequence simulation using backpropagation through AlphaFold2
 
-Notebook-based examples for sequence optimization by backpropagation through AlphaFold2, using ColabDesign. The provided notebook demonstrates optimization against a fixed target structure, visualization of optimization metrics, and propagation along a rooted phylogenetic tree.
+Notebook-based examples for sequence optimization by backpropagation through AlphaFold2, using [ColabDesign](https://github.com/sokrypton/ColabDesign). The provided notebook demonstrates optimization against a fixed target structure, visualization of optimization metrics, and propagation along a rooted phylogenetic tree.
 
 ## 1. Installation
 
@@ -17,14 +17,14 @@ The environment pins Python 3.10.16, JAX/JAXlib 0.4.38, the CUDA 12 JAX plugins,
 
 ## 2. Run the examples
 
-Open `afback_example.ipynb` from the repository root and run cells in order. The configuration cell defines the paths to model parameters, the target structure, the chain identifier, and the Newick tree. The first example runs 100 optimization steps and plots six trajectory metrics. The second runs a 30-step root initialization with ProteinMPNN guidance and then optimizes sequences along tree branches, writing named-node sequences to `outputs/tree_sequences.fasta`.
+Open `afback_example.ipynb` from the repository root and run cells in order. The configuration cell defines the paths to model parameters, the target structure, the chain identifier, and the Newick tree. The first example runs the simple forward simulation of 100 steps. The second runs the simulation along a given tree.
 
 - `AF_DATA_DIR`: directory containing the `params/` subdirectory. You can point this to existing AlphaFold parameters instead of downloading them.
-- `PDB_FILE`, `CHAIN`: target structure and chain. The default uses PDB entry [1AW0](https://www.rcsb.org/structure/1AW0), chain A (downloaded from RCSB PDB).
-- `TREE_FILE`: rooted Newick file read with ETE3 (`format=1`). The included `demo_tree.nwk` is a synthetic three-tip demonstration, not an experimentally inferred tree. Use unique names for nodes whose sequences you want to retain; unnamed nodes are not recorded.
+- `PDB_FILE`, `CHAIN`: target structure and chain. 
+- `TREE_FILE`: rooted Newick file read with ETE3 (`format=1`). 
 - `step_per_unit`: the number of optimization steps per branch length unit (500 in the tree example); each branch has at least one step.
 
-For more adjustable parameters, see the notebook for details.
+For more adjustable parameters (the weight of the different items in the loss function), see the notebook for details.
 
 ## 3. Model weights and upstream software
 
