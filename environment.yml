@@ -1,0 +1,80 @@
+# Reproduction environment for Linux x86_64 with an NVIDIA CUDA 12-capable GPU.
+# Scientific versions and ColabDesign commit are taken from the supplied environment.
+name: afbackpropagation
+channels:
+- conda-forge
+- nodefaults
+dependencies:
+- python=3.10.16
+- pip=24.3.1
+- setuptools=75.6.0
+- wheel=0.45.1
+- curl
+- tar
+- git
+- pip:
+  - absl-py==2.1.0
+  - attrs==24.3.0
+  - biopython==1.84
+  - chex==0.1.88
+  - colabdesign @ git+https://github.com/sokrypton/ColabDesign.git@4c0bc6d67f8f967135ecccc135a26b3bfded25e8
+  - colorama==0.4.6
+  - contourpy==1.3.1
+  - cycler==0.12.1
+  - debugpy==1.8.11
+  - dm-haiku==0.0.13
+  - dm-tree==0.1.8
+  - ete3==3.1.3
+  - etils==1.11.0
+  - fastjsonschema==2.21.1
+  - fonttools==4.55.3
+  - immutabledict==4.2.1
+  - jax==0.4.38
+  - jax-cuda12-pjrt==0.4.38
+  - jax-cuda12-plugin==0.4.38
+  - jaxlib==0.4.38
+  - jmp==0.0.4
+  - joblib==1.4.2
+  - jsonschema==4.23.0
+  - jsonschema-specifications==2024.10.1
+  - kiwisolver==1.4.8
+  - matplotlib==3.10.0
+  - ml-collections==1.0.0
+  - ml-dtypes==0.5.0
+  - nbformat==5.10.4
+  - networkx==3.4.2
+  - numpy==1.26.4
+  - nvidia-cublas-cu12==12.6.4.1
+  - nvidia-cuda-cupti-cu12==12.6.80
+  - nvidia-cuda-nvcc-cu12==12.6.85
+  - nvidia-cuda-runtime-cu12==12.6.77
+  - nvidia-cudnn-cu12==9.6.0.74
+  - nvidia-cufft-cu12==11.3.0.4
+  - nvidia-cusolver-cu12==11.7.1.2
+  - nvidia-cusparse-cu12==12.5.4.2
+  - nvidia-nccl-cu12==2.23.4
+  - nvidia-nvjitlink-cu12==12.6.85
+  - opt-einsum==3.4.0
+  - optax==0.2.4
+  - pandas==2.2.3
+  - pillow==11.0.0
+  - plotly==5.24.1
+  - psutil==6.1.0
+  - py3dmol==2.4.2
+  - pyparsing==3.2.0
+  - pytz==2024.2
+  - pyyaml==6.0.2
+  - pyzmq==26.2.0
+  - referencing==0.36.1
+  - rpds-py==0.22.3
+  - scikit-learn==1.6.1
+  - scipy==1.14.1
+  - seaborn==0.13.2
+  - tabulate==0.9.0
+  - tenacity==9.0.0
+  - threadpoolctl==3.5.0
+  - toolz==1.0.0
+  - tornado==6.4.2
+  - tqdm==4.70.0
+  - tzdata==2024.2
+  - ipykernel==6.29.5
