@@ -7,6 +7,7 @@ Notebook-based examples for sequence optimization by backpropagation through Alp
 The environment targets **Linux x86_64 with an NVIDIA GPU**, a compatible CUDA 12 NVIDIA driver, and Conda (or Miniforge). An internet connection and several GB of disk space are required for Python dependencies and model parameters. Run the following from the repository root:
 
 ```bash
+git clone https://github.com/KYQiu21/AF-back-evolution.git
 conda env create -f environment.yml
 conda activate afbackpropagation
 bash download_data.sh
